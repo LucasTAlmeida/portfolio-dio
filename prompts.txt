@@ -1,0 +1,6 @@
+# Prompts Utilizados para Criar o Projeto
+
+1. Crie um portfólio web responsivo com HTML, CSS e JavaScript para o desafio da DIO, inspirado em um template moderno do Figma. O site deve ter seções de home, sobre, projetos e contato, com navegação suave e design limpo.
+2. Gere um ebook em Markdown com dicas práticas para criar portfólios de destaque, no estilo do repositório https://github.com/felipeAguiarCode/prompts-recipe-to-create-a-ebook.
+3. Crie um README no estilo do repositório prompts-recipe-to-create-a-ebook, incluindo a estrutura do projeto, prompts utilizados, links para o artigo e template Figma, e instruções para executar o projeto.
+4. Adicione um arquivo prompts.txt listando todos os prompts usados na criação do projeto, seguindo o padrão de organização do repositório de referência.
